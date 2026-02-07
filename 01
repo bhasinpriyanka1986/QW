@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paradise Wedding Resort</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f5f0;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1200x400?text=Wedding+Resort+Hero+Image') no-repeat center/cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        h1 { font-size: 3em; margin: 0; }
+        p { margin: 10px 0; }
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .cta {
+            background: #d4af37;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .cta:hover { background: #b8952a; }
+        #gallery img {
+            width: 100%;
+            max-width: 300px;
+            margin: 10px;
+            border-radius: 8px;
+        }
+        #gallery { display: flex; flex-wrap: wrap; justify-content: center; }
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background: #d4af37;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover { background: #b8952a; }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h1>Paradise Wedding Resort</h1>
+            <p>Your Dream Wedding Awaits</p>
+            <a href="#contact" class="cta">Book Now</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Nestled on a pristine beach, Paradise Wedding Resort offers breathtaking ocean views, lush gardens, and personalized service for your perfect day. From intimate ceremonies to grand celebrations, we make every moment magical.</p>
+    </section>
+
+    <section id="packages">
+        <h2>Wedding Packages</h2>
+        <ul>
+            <li><strong>Basic Bliss:</strong> $5,000 – Ceremony and reception for up to 50 guests, including basic decor and officiant.</li>
+            <li><strong>Deluxe Dream:</strong> $10,000 – Includes photography, catering, floral arrangements, and accommodations for the couple.</li>
+            <li><strong>All-Inclusive Fantasy:</strong> $15,000 – Full package with videography, transportation, and honeymoon suite.</li>
+        </ul>
+        <a href="#contact" class="cta">Inquire About Packages</a>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <img src="https://via.placeholder.com/300x200?text=Wedding+Photo+1" alt="Wedding Photo 1">
+        <img src="https://via.placeholder.com/300x200?text=Wedding+Photo+2" alt="Wedding Photo 2">
+        <img src="https://via.placeholder.com/300x200?text=Wedding+Photo+3" alt="Wedding Photo 3">
+        <img src="https://via.placeholder.com/300x200?text=Wedding+Photo+4" alt="Wedding Photo 4">
+    </section>
+
+    <section id="services">
+        <h2>Services</h2>
+        <p>We provide end-to-end wedding planning: catering, photography, music, transportation, and more. Our team ensures everything runs smoothly.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact & Booking</h2>
+        <p>Ready to plan? Reach out to us!</p>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p>Email: info@paradiseweddingresort.com | Phone: (123) 456-7890</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Paradise Wedding Resort. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            console.log('Form submitted:', { name, email, message });
+            alert('Thank you! We\'ll get back to you soon.');
+            // In a real site, send this data to a server or service like EmailJS.
+        });
+    </script>
+</body>
+</html>
